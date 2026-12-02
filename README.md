@@ -13,24 +13,7 @@
   <a href="https://www.linkedin.com/in/harsha-anbu-gowri">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:agharsha.anbu@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/harsha._.ag">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
 </p>
-
----
-
-### 🧑‍💻 About Me
-
-I am a full-stack developer. I build web apps with **React** and **Spring Boot**, and my iOS app with **React Native** and **Expo**. I completed my Master's in Canada in August 2026.
-
-- 🎓 **Master's in Applied Computer Science** — Concordia University, Montreal
-- 🎓 **B.Tech in Information Technology** — Coimbatore Institute of Technology, India
-- 💼 Former **Data Assurance Analyst** at **Ernst & Young**
-- 📫 Reach me at **agharsha.anbu@gmail.com**
 
 ---
 
@@ -91,9 +74,3 @@ I am a full-stack developer. I build web apps with **React** and **Spring Boot**
 | **Towinly**: platform connecting elders and helpers, web app plus an iOS app in TestFlight (main project) | Java 21 · Spring Boot · React · React Native | [Web](https://github.com/Harsha-anbu-g/Towin) · [iOS app](https://github.com/Harsha-anbu-g/ToWin-App) · [www.towinly.com](https://www.towinly.com) · [Instagram](https://www.instagram.com/towinly.trust/) · [LinkedIn](https://www.linkedin.com/company/towinly/) |
 | **Quiz App** — RESTful quiz backend with CRUD & score calculation         | Spring Boot · PostgreSQL · JPA | [View](https://github.com/Harsha-anbu-g/quiz-spring) |
 | **Book Review Analytics** — Distributed analysis of ~3M reviews using MPI | Python · Docker · MPI · Pandas | [View](https://github.com/Harsha-anbu-g/docker-mpi)  |
-
----
-
-<p align="center">
-  <em>I'm open to full-time and part-time opportunities. Let's connect!</em>
-</p>
