@@ -1,22 +1,3 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/light.svg">
-    <img alt="Harshavardhan Anbuchezhian Gowri — Full-Stack Engineer" src="assets/dark.svg" width="100%">
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://harshavardhanag.com/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/harsha-anbu-gowri">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
----
-
 ### 🛠️ Tech Stack
 
 **Frontend & Mobile**
