@@ -1,7 +1,9 @@
-### 🚀 Projects
-
-| Project                                                                   | Tech                           | Repo                                                 |
-| ------------------------------------------------------------------------- | ------------------------------ | ---------------------------------------------------- |
-| **Towinly**: platform connecting elders and helpers, web app plus an iOS app in TestFlight (main project) | Java 21 · Spring Boot · React · React Native | [Web](https://github.com/Harsha-anbu-g/Towinly) · [iOS app](https://github.com/Harsha-anbu-g/Towinly-App) · [www.towinly.com](https://www.towinly.com) · [Instagram](https://www.instagram.com/towinly.trust/) · [LinkedIn](https://www.linkedin.com/company/towinly/) |
-| **Quiz App** — RESTful quiz backend with CRUD & score calculation         | Spring Boot · PostgreSQL · JPA | [View](https://github.com/Harsha-anbu-g/quiz-spring) |
-| **Book Review Analytics** — Distributed analysis of ~3M reviews using MPI | Python · Docker · MPI · Pandas | [View](https://github.com/Harsha-anbu-g/docker-mpi)  |
+<p align="center">
+  <a href="https://harshavardhanag.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/light.svg">
+      <img alt="Harshavardhan, Software Engineer" src="assets/dark.svg" width="100%">
+    </picture>
+  </a>
+</p>
